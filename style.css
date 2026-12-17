@@ -1,0 +1,143 @@
+h1 {
+    color: brown;
+    display: flex;
+    justify-content: center;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(6, 0, 24);
+}
+
+p {
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+}
+
+ul {
+    color: whitesmoke;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style-type: none;
+}
+
+section {
+    background-color: rgb(0, 20, 38);
+    border: 3px solid #334155;
+    border-radius: 12px;
+    margin: 1px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    text-align: center;
+}
+
+figcaption {
+    color: whitesmoke;
+    font-size: 30px;
+}
+
+exposition {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h4 {
+    color: whitesmoke;
+}
+
+footer section {
+    background-color: rgb(23, 23, 34);
+    border: 3px solid #23272e
+}
+
+header section {
+    background-color: rgb(8, 33, 54);
+    border: 3px solid #3a4d67
+}
+
+div {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    margin: 3px;
+    background-color: #3a4d67;
+    border: 1px solid #334155
+}
+
+#cookie {
+    color: whitesmoke;
+    text-decoration:none;
+}
+
+h2 {
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 500px) {
+    img {
+        width: 75%;
+        height: auto;
+        display: flex;
+        justify-content:last baseline;
+    }
+    figcaption {
+        font-size: 2rem;
+    }
+     h1,p {
+        font-size: 2rem;
+    }
+    li {
+    font-size: 1rem;
+    }
+}
+
+@media (max-width: 350px) {
+    img {
+        width: 50%;
+        height: auto;
+    }
+    figure {
+        display: flex;
+        justify-content: center;
+    }
+    figcaption {
+        font-size: 1rem;
+    }
+     h1,p {
+        font-size: 1rem;
+    }
+    li {
+        font-size: 0.5rem;
+    }
+}
+
+@media (min-width: 600px ) {
+    h1,p {
+        font-size: 2rem;
+    }
+    li {
+        font-size: 1.5rem;
+    }
+    main {
+        display:flex;
+        flex-direction: row-reverse;
+        justify-content: center;
+        width:100;
+        flex-wrap: wrap;
+
+        img{
+            width:200px;
+        }
+    }
+
+}
