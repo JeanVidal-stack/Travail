@@ -83,6 +83,7 @@ h2 {
     justify-content: center;
 }
 
+
 @media (max-width: 500px) {
     img {
         width: 75%;
