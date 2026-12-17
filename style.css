@@ -83,6 +83,10 @@ h2 {
     justify-content: center;
 }
 
+#lune {
+    background-color: rgb(21, 21, 80);
+}
+
 
 @media (max-width: 500px) {
     img {
